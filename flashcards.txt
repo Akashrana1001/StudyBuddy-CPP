@@ -1,0 +1,4 @@
+what is Big (O)
+worst case complexities
+what is bst
+a datastructure
